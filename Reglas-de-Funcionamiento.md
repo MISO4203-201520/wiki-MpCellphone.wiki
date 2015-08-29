@@ -1,5 +1,3 @@
-#**Reglas de Funcionamiento**
-
 Para lograr un buen trabajo de los miembros del equipo, cada uno se compromete a dar un buen cumplimiento a cada una de las reglas plasmadas a continuación:
 
 **1.** Asistir a las reuniones.
