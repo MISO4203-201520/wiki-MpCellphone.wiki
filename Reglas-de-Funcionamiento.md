@@ -30,7 +30,7 @@ Para lograr un buen trabajo de los miembros del equipo, cada uno se compromete a
 
 **1. Reuniones**
 
-![](https://drive.google.com/open?id=0B4sjLEGX88nybllwNjIxb3VlMGs)
+![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/Horario.PNG)
 
 **2. Reunión de revisión - chequeo entrega**
 
