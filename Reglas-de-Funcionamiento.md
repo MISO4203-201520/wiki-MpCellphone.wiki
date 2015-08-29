@@ -34,7 +34,7 @@ Para lograr un buen trabajo de los miembros del equipo, cada uno se compromete a
 
 **2. Reunión de revisión - chequeo entrega**
 
-![](https://drive.google.com/open?id=0B4sjLEGX88nyWllqeTE4ZnhNb1U)
+
 
 ## **Calidad en los entregables**
 
