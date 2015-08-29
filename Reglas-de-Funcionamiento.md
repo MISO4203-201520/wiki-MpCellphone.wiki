@@ -34,7 +34,7 @@ Para lograr un buen trabajo de los miembros del equipo, cada uno se compromete a
 
 **2. Reunión de revisión - chequeo entrega**
 
-
+![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/Horario2.PNG)
 
 ## **Calidad en los entregables**
 
