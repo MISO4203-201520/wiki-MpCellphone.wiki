@@ -6,7 +6,7 @@ Para lograr un buen trabajo de los miembros del equipo, cada uno se compromete a
 
 **2.** Compromiso con la calidad en los entregables.
 
-**3.** Las comunicaciones se harán vía _**Hangout **_ y _**Whatsapp**_.
+**3.** Las comunicaciones se harán vía _**Hangout**_ y _**Whatsapp**_.
 
 **4.** Avisar al momento de realizar commit, con el fin de evitar algún conflicto en el repositorio.
 
