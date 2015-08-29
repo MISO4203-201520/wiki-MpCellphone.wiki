@@ -10,5 +10,6 @@ Para el buen trabajo del equipo decidimos elegir **dos frases de guía para equi
 
 _Keep it simple:_ la mayoría de sistemas funcionan mejor si se mantienen simples que si se hacen complejos. Orientado por la frase de Albert Einstein que dice: _**"Hazlo todo tan simple como sea posible, pero no más simple"**_
 
-2. **“Estoy convencido de que por lo menos la mitad de lo que separa a los emprendedores exitosos de los que no lo son es mera perseverancia.”** Steve Jobs. Aplicado a grupos de trabajo en especial al nuestro.
+
+**2. “Estoy convencido de que por lo menos la mitad de lo que separa a los emprendedores exitosos de los que no lo son es mera perseverancia.”** Steve Jobs. Aplicado a grupos de trabajo en especial al nuestro.
 
