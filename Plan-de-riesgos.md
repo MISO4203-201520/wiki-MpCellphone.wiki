@@ -12,4 +12,4 @@ Los riesgos planteados para el ciclo 1 son:
 
 **3. Si** el equipo  no trabaja de manera organizada y coordinada, **entonces:** el proyecto no cumplirá los requerimientos, tendrá retrasos importantes, mala calidad y el equipo no estará motivado.
 
-https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/PlanMitigacion3.png
+![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/PlanMitigacion3.png)
