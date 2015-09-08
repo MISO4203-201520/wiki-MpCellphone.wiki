@@ -1,5 +1,3 @@
-## Funcionalidades generales requeridas para el proyecto
-
 Como código de los requerimientos se define FG (Funcionalidad General) 
 
 **Código**| **Requerimiento**
