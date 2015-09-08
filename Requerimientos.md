@@ -15,7 +15,7 @@ REQ-03 | Realizar la actualización de los datos personales.
 **2. Catálogo de Productos:** el proveedor puede ver y crear su propio catálogo de productos (Listado de teléfonos celulares)
 
 **Código**| **Requerimiento**
-:-- | :--: 
+:--  | :--: 
 REQ-04 | El sistema presenta opciones para editar el catálogo del proveedor. 
 REQ-05 | El proveedor puede consultar, agregar, editar o eliminar productos solamente de su catálogo. No debe permitirse que pueda ver o editar catálogos de otros proveedores.
 REQ-06 | El sistema debe validar que no se incluya un producto con imei previamente registrado (consumir servicio imei Policía Nacional). Si existe el IMEI en el servicio no debe permitir la creación.
@@ -43,6 +43,7 @@ REQ 13 | El sistema permite agregar comentarios sobre cada producto.
 ## Requerimientos relacionados con el cliente.
 
 **1. Datos:** Se mantienen los requerimientos REQ-01, REQ-02 y REQ-03 pero orientado al cliente.
+
 **2. Galería:** El cliente sólamente puede ver un listado de productos con cierta  información para poder decidir su compra. FG-01
 
 **Código**| **Requerimiento**
