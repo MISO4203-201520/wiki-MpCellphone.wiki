@@ -33,3 +33,8 @@ El objetivo de la tabla es a partir del objetivo en general descomponerlo de man
 * **Peso característica:** esta columna calcula el valor que tiene cada objetivo específico en el objetivo general. Por ejemplo en caso de ser **3** objetivos específicos el valor de esta columna será **1/3.**
 
 * **Peso Total:** el peso total hace referencia a la **multiplicación** entre el peso de la característica u objetivo específico y el total **dividido** en el total de los integrantes. (PesoCaracteristica*Total)/# Integrantes.
+
+Para ver el excel con lo relacionado con los objetivos del ciclo puede ingresar al documento a través del siguiente enlace:
+
+https://docs.google.com/spreadsheets/d/1EtvLycIxQSqvdnyDyztMKaLqXZbnwIHTcxSNj-1XwuA/edit?usp=sharing
+
