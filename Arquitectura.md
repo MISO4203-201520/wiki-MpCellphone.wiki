@@ -28,14 +28,14 @@ Esta vista se enfoca en mostrar la organización del software en su ambiente de 
 
 El proyecto actualmente se encuentra organizado de la siguiente manera:
 
-1. Proyecto Maven el cual cuenta con dos módulos uno de lógica y el otro que contiene la parte web.
+**1.** Proyecto Maven el cual cuenta con dos módulos uno de lógica y el otro que contiene la parte web.
 
 ![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/Maven.PNG)
 
-2. En el módulo de la lógica se encuentra los EJB y clases de JPA de cada uno de los componentes de la aplicación, teniendo manejo de DTO's, Entidades, Convertidores (Paquete en donde se encuentra relacionado el DTO con su respectiva Entidad), API (Contiene las interfaces implementadas en los EJB la cuales se inyectan en los servicios REST para lograr la comunicación), EJB's, Persistence.
+**2.** En el módulo de la lógica se encuentra los EJB y clases de JPA de cada uno de los componentes de la aplicación, teniendo manejo de DTO's, Entidades, Convertidores (Paquete en donde se encuentra relacionado el DTO con su respectiva Entidad), API (Contiene las interfaces implementadas en los EJB la cuales se inyectan en los servicios REST para lograr la comunicación), EJB's, Persistence.
 
 ![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/Logic.PNG)
 
-3. En el módulo web, se encuentran los componentes web de la aplicación a través del manejo de Angular por tal motivo se encuentran 3 archivos básicos en cada componente el ctrl, svc, model; estos archivos javascript que manipulan la información de cada componente en la parte web. Por otra parte se encuentra el paquete que contiene los servicios REST y la configuración del sistema de autenticación trabajados.
+**3.** En el módulo web, se encuentran los componentes web de la aplicación a través del manejo de Angular por tal motivo se encuentran 3 archivos básicos en cada componente el ctrl, svc, model; estos archivos javascript que manipulan la información de cada componente en la parte web. Por otra parte se encuentra el paquete que contiene los servicios REST y la configuración del sistema de autenticación trabajados.
 
 ![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/web.PNG)
