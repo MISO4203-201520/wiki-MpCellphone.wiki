@@ -118,10 +118,11 @@ REQ-38 | Dentro de los temas a calificar, el usuario podrá escoger un proveedor
 :-- | :--: 
 REQ-39 | El sistema permite agregar comentarios sobre cada producto. 
 REQ-40 | El sistema permite agregar preguntas al proveedor sobre sus producto. 
+REQ-41 | El sistema permite listar los comentarios hecho a un producto
 
 ## Requerimientos relacionados con el administrador.
 
 **Código**| **Requerimiento**
 :-- | :--: 
-REQ-41 | El sistema debe ofrecer al usuario con el rol de administrador el servicio de ver los usuarios registrados en la aplicación y sus roles. Se debe agregar el rol de administrador en Stormpath.
-REQ-42 | Disponer de una opción para actualizar los datos de los usuarios y cambiar la clave de acceso. Estos cambios se deben persistir en la base de datos y en Stormpath.
+REQ-42 | El sistema debe ofrecer al usuario con el rol de administrador el servicio de ver los usuarios registrados en la aplicación y sus roles. Se debe agregar el rol de administrador en Stormpath.
+REQ-43 | Disponer de una opción para actualizar los datos de los usuarios y cambiar la clave de acceso. Estos cambios se deben persistir en la base de datos y en Stormpath.
