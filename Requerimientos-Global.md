@@ -97,7 +97,7 @@ REQ-31 | El sistema envía automáticamente al correo del cliente la factura.
 REQ-32 | Registrar datos iniciales para la transacción: seleccionar tipo de transacción, medio de pago y opciones de envío. 
 REQ-33 | Validar o aprobar transacción. (Comprar).
 REQ-34 | El sistema debe presentar una opción para ver la lista de transacciones realizadas por el cliente. FG-11
-REQ-36 | Realizar búsqueda por rangos de fechas. FG-06
+REQ-35 | Realizar búsqueda por rangos de fechas. FG-06
 
 **7. Calificación:** El sistema muestra una vista que permite al usuario calificar el servicio prestado. FG-07.
 
@@ -105,9 +105,9 @@ REQ-36 | Realizar búsqueda por rangos de fechas. FG-06
 
 **Código**| **Requerimiento**
 :-- | :--: 
-REQ-37 | El usuario puede calificar los servicios de la aplicación.
-REQ-38 | El sistema debe mostrar varios temas a calificar para medir la calidad por separado. 
-REQ-39 | Dentro de los temas a calificar, el usuario podrá escoger un proveedor y darle su calificación.
+REQ-36 | El usuario puede calificar los servicios de la aplicación.
+REQ-37 | El sistema debe mostrar varios temas a calificar para medir la calidad por separado. 
+REQ-38 | Dentro de los temas a calificar, el usuario podrá escoger un proveedor y darle su calificación.
 
 **8. Comentarios:** El cliente puede hacer comentarios o preguntas a un proveedor sobre un producto específico.
 
@@ -116,12 +116,12 @@ REQ-39 | Dentro de los temas a calificar, el usuario podrá escoger un proveedor
 
 **Código**| **Requerimiento**
 :-- | :--: 
-REQ-40 | El sistema permite agregar comentarios sobre cada producto. 
-REQ-41 | El sistema permite agregar preguntas al proveedor sobre sus producto. 
+REQ-39 | El sistema permite agregar comentarios sobre cada producto. 
+REQ-40 | El sistema permite agregar preguntas al proveedor sobre sus producto. 
 
 ## Requerimientos relacionados con el administrador.
 
 **Código**| **Requerimiento**
 :-- | :--: 
-REQ-42 | El sistema debe ofrecer al usuario con el rol de administrador el servicio de ver los usuarios registrados en la aplicación y sus roles. Se debe agregar el rol de administrador en Stormpath.
-REQ-43 | Disponer de una opción para actualizar los datos de los usuarios y cambiar la clave de acceso. Estos cambios se deben persistir en la base de datos y en Stormpath.
+REQ-41 | El sistema debe ofrecer al usuario con el rol de administrador el servicio de ver los usuarios registrados en la aplicación y sus roles. Se debe agregar el rol de administrador en Stormpath.
+REQ-42 | Disponer de una opción para actualizar los datos de los usuarios y cambiar la clave de acceso. Estos cambios se deben persistir en la base de datos y en Stormpath.
