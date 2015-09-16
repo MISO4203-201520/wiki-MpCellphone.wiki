@@ -42,6 +42,7 @@ REQ-03 | Realizar la actualización de los datos personales.
 REQ-08 | Los datos de los productos son: marca, modelo, imei, nombre, breve descripción y una imágen o foto del mismo, valor de venta unitario, porcentaje de descuento e indicador de oferta.
 
 **Miguel Olivares**
+
 **Código**| **Requerimiento**
 :-- | :--: 
 REQ-17 | El cliente puede buscar productos por los siguientes filtros: modelo, marca, ciudad de venta, rango de precios, proveedor, calificación del proveedor, producto en oferta (FG-05) y categoría de producto.
