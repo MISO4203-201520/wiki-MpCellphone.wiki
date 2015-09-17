@@ -59,7 +59,5 @@ REQ-31 | El sistema envía automáticamente al correo del cliente la factura.
 
 **Código**| **Requerimiento**
 :-- | :--: 
-REQ-39 | El sistema permite agregar comentarios sobre cada producto. 
-REQ-40 | El sistema permite agregar preguntas al proveedor sobre sus producto. 
 REQ-41 | El sistema permite listar los comentarios hecho a un producto
 
