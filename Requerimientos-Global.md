@@ -20,7 +20,7 @@ REQ-04 | El sistema presenta opciones para editar el catálogo del proveedor.
 REQ-05 | El proveedor puede consultar, agregar, editar o eliminar productos solamente de su catálogo. No debe permitirse que pueda ver o editar catálogos de otros proveedores.
 REQ-06 | El sistema debe validar que no se incluya un producto con imei previamente registrado (consumir servicio imei Policía Nacional). Si existe el IMEI en el servicio no debe permitir la creación.
 REQ-07 | El sistema debe validar que no se incluyan productos que se encuentren en las bases de datos de robados.
-REQ-08 | Los datos de los productos son: marca, modelo, imei, nombre, breve descripción y una imágen o foto del mismo, valor de venta unitario, porcentaje de descuento e indicador de oferta.
+REQ-08 | El sistema debe permitir actualizar los datos de los productos son: marca, modelo, imei, nombre, breve descripción y una imágen o foto del mismo, valor de venta unitario, porcentaje de descuento e indicador de oferta.
 REQ-09 | Para datos que representan valores monetarios y porcentajes, el sistema debe permitir ingresar hasta dos (2) decimales.
 REQ-10 | El sistema debe permitir identificar los productos en oferta y desplegarlo a través de una opción.
 
