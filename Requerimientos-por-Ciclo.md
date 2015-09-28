@@ -39,7 +39,7 @@ REQ-03 | Realizar la actualización de los datos personales.
 
 **Código**| **Requerimiento**
 :--  | :--:
-REQ-08 | Los datos de los productos son: marca, modelo, imei, nombre, breve descripción y una imágen o foto del mismo, valor de venta unitario, porcentaje de descuento e indicador de oferta.
+REQ-08 | El sistema debe permitir actualizar los datos de los productos son: marca, modelo, imei, nombre, breve descripción y una imágen o foto del mismo, valor de venta unitario, porcentaje de descuento e indicador de oferta.
 
 **Miguel Olivares**
 
