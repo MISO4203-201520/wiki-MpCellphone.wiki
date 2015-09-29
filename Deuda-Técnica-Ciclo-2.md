@@ -1,4 +1,4 @@
-**Ciclo 2**
+**Ciclo 3**
 
 De la deuda técnica que quedo del ciclo 1 se cumplieron las mejoras especificadas con código **MJ-01, MJ-02**.
 
