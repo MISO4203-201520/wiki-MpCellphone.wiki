@@ -28,3 +28,4 @@
 * [[Sonar Calidad]]
 * [[Deuda Técnica Ciclo 2]]
 * [[Cierre Ciclo 2]]
+*[[Seguimiento valor ganado- Análisis de Estrella]]
