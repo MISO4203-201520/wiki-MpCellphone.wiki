@@ -11,12 +11,12 @@ Al respecto en el ciclo 2 logramos:
 
 **Conclusiones del producto**
 
-* Se desarrollaron ocho (8) requerimientos definidos en el inicio del ciclo.
+* Se desarrollaron los nueve(9) requerimientos definidos en el inicio del ciclo.
 
 **Conclusiones sobre el proceso**
 
 *Hubo interés del equipo en conocer como realizar las pruebas, pero el tiempo no fue organizado correctamente para realizar la implementación.
 
-*Se resolvieron ocho de los requerimientos propuestos para el ciclo.
+*Se resolvieron en su totalidad los requerimientos definidos para el ciclo.
 
 *El equipo es consciente de que los issues en Sonar se incrementarían. Se proponen actividades al respecto para empezar a resolverlos en el siguiente ciclo.
