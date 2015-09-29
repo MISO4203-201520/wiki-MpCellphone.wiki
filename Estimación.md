@@ -3,3 +3,8 @@ EN cuanto a la estimación se realizó la tarea de identificar las LOC que traba
 En el enlace que se encuentra a continuación se tiene el **informe de líneas de codigo** por requerimiento del ciclo 1.
 
 https://docs.google.com/spreadsheets/d/1_k4qnegxiLhCycbTxV8xOJfDqawTLBwnw9-_yF00PuA/edit?usp=sharing
+
+![](http://www.liderdeproyecto.com/articulos/imagenes/junta-tiempo.jpg)
+
+La estimación realizada para el ciclo dos de los requerimietos se encuentra consignada en el siguiente Excel encontrado en el enlace: https://docs.google.com/spreadsheets/d/1ox6pf37F-od2y5CsXPoobXnay92V6_J5KSoxqxC6V08/edit#gid=1833608729
+
