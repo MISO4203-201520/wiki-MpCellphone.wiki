@@ -18,11 +18,11 @@
 * [[Cierre Ciclo 1]]
 
 **Ciclo 2**
-* [[Objetivos y su medición Ciclo 2|123]]
+* [[Objetivos y medición ]]
 * [[Plan de riesgos Ciclo 2]]
-* [[Reglas de funcionamiento Ciclo ]]
+* [[Reglas de funcionamiento]]
 * [[Requerimientos Ciclo 2]]
 * [[Manejo de tareas Ciclo 2]]
-* [[Sonar Calidad de la aplicación]]
-* [[Deuda Técnica]]
-* [[Cierre Ciclo 1]]
+* [[Sonar Calidad]]
+* [[Deuda Técnica Ciclo 2]]
+* [[Cierre Ciclo 2]]
