@@ -25,8 +25,9 @@
 * [[Seguimiento de tareas]]
 * [[Estimación]]
 * [[Técnica de Valor Ganado]]
+* [[Seguimiento valor ganado- Análisis de Estrella]]
 * [[Sonar Calidad]]
 * [[Deuda Técnica Ciclo 2]]
-* [[Cierre Ciclo 2]]
-* [[Seguimiento valor ganado- Análisis de Estrella]]
-* [[Conclusión (Análisis de Estrella)]]
+* [[Cierre Ciclo 2 Análisis Estrella]]
+
+
