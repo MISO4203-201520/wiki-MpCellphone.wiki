@@ -1,5 +1,3 @@
-### Requerimientos Ciclo 1
-
 Los requerimientos del ciclo 1 son los mostrados a continuación, los cuales se encuentran mapeados a un código en el listado general de requerimientos.
 
 **R1.** El sistema debe ofrecer al comprador la opción de pagar la compra. Se debe mostrar un formulario para realizar el pago que despliegue el total de la compra y el desglose en impuestos. Suponga que hay un impuesto a las ventas del 16% . Debe estar la posibilidad de seleccionar el tipo de tarjeta crédito/debito con el que se realizará el pago. Cuando el usuario seleccione pagar, el sistema debe guardar la información sobre el pago de forma persistente en la base de datos. **Cindy Hernández**
