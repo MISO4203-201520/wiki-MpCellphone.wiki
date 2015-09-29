@@ -14,7 +14,7 @@ Para el ciclo 2 se plantean los siguientes objetivos:
 **3.** Estimación
 * Estimar tiempo de construcción de artefactos del ciclo 2, para este objetivo se plantea una métrica fuera de la metodología usada para la medición de los objetivos.
 
-                 _**Diferencia de el tiempo estimado y el tiempo real gastado**_
+                  **Diferencia de el tiempo estimado y el tiempo real gastado**
 
 **4.** Planeación
 * Realizar planeación semana 1
@@ -24,7 +24,7 @@ Para el ciclo 2 se plantean los siguientes objetivos:
 **5.** Valor Ganado
 *  Utilizar el concepto de valor ganado para la realizar seguimiento .
 
-** OBJETIVOS INDIVIDUALES**
+**OBJETIVOS INDIVIDUALES**
 
 **1.** Seguimiento
 * Conocer y manejar YouTrack.
@@ -41,8 +41,9 @@ Para el ciclo 2 se plantean los siguientes objetivos:
 * Entender los objetivos del ciclo 2
 
 
-**Metodología
+**Metodología**
 Para este ciclo se continua trabajando con la misma metodología planteada en el ciclo 1.
 
-Para ver el excel con lo relacionado con los objetivos del ciclo puede ingresar al documento a través del siguiente enlace:
+Para ver el Excel con lo relacionado con los objetivos del ciclo puede ingresar al documento a través del siguiente enlace:
+
 https://docs.google.com/spreadsheets/d/1D2yTuUZBSiVFYnIgvDlUdUzClckQHWSii_WSdQc4T-k/edit?usp=sharing
