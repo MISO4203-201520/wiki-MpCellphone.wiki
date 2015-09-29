@@ -20,7 +20,7 @@
 **Ciclo 2**
 * [[Reglas de funcionamiento]]
 * [[Objetivos y medición ]]
-* [[Plan de riesgos Ciclo 2]]
+* [[Plan de riesgos]]
 * [[Requerimientos Ciclo 2]]
 * [[Seguimiento de tareas]]
 * [[Estimación]]
