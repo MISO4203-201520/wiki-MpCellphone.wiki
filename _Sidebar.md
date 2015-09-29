@@ -8,9 +8,9 @@
 * [[Arquitectura]]
 
 **Ciclo 1**
+* [[Reglas de funcionamiento]]
 * [[Objetivos y su medición]]
 * [[Plan de riesgos]]
-* [[Reglas de funcionamiento]]
 * [[Requerimientos Ciclo 1]]
 * [[Manejo de tareas Ciclo 1]]
 * [[Sonar Calidad de la aplicación]]
