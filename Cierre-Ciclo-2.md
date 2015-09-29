@@ -20,3 +20,9 @@ Al respecto en el ciclo 2 logramos:
 *Se resolvieron en su totalidad los requerimientos definidos para el ciclo.
 
 *El equipo es consciente de que los issues en Sonar se incrementarían. Se proponen actividades al respecto para empezar a resolverlos en el siguiente ciclo.
+
+## Análisis de Estrella
+
+Utilizando la técnica de análisis de estrella, incluimos los principales aspectos de mejora para el Ciclo 3
+
+![Conclusión](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/Conclusion.png)
