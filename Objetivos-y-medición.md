@@ -14,7 +14,7 @@ Para el ciclo 2 se plantean los siguientes objetivos:
 **3.** Estimación
 * Estimar tiempo de construcción de artefactos del ciclo 2, para este objetivo se plantea una métrica fuera de la metodología usada para la medición de los objetivos.
 
-                  **Diferencia de el tiempo estimado y el tiempo real gastado**
+                 Diferencia de el tiempo estimado y el tiempo real gastado
 
 **4.** Planeación
 * Realizar planeación semana 1
