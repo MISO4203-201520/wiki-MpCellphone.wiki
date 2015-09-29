@@ -22,7 +22,7 @@
 * [[Plan de riesgos Ciclo 2]]
 * [[Reglas de funcionamiento]]
 * [[Requerimientos Ciclo 2]]
-* [[Manejo de tareas Ciclo 2]]
+* [[Seguimiento de tareas]]
 * [[Estimación]]
 * [[Técnica de Valor Ganado]]
 * [[Sonar Calidad]]
