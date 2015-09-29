@@ -23,6 +23,8 @@
 * [[Reglas de funcionamiento]]
 * [[Requerimientos Ciclo 2]]
 * [[Manejo de tareas Ciclo 2]]
+* [[Estimación]]
+* [[Técnica de Valor Ganado]]
 * [[Sonar Calidad]]
 * [[Deuda Técnica Ciclo 2]]
 * [[Cierre Ciclo 2]]
