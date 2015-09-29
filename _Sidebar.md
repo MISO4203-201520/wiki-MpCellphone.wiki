@@ -18,9 +18,9 @@
 * [[Cierre Ciclo 1]]
 
 **Ciclo 2**
+* [[Reglas de funcionamiento]]
 * [[Objetivos y medición ]]
 * [[Plan de riesgos Ciclo 2]]
-* [[Reglas de funcionamiento]]
 * [[Requerimientos Ciclo 2]]
 * [[Seguimiento de tareas]]
 * [[Estimación]]
