@@ -16,9 +16,11 @@ Según la Complejidad ciclomática: métrica del software que proporciona una me
 
 Se juzga que el riesgo actual del proyecto se tiene que:
 
-**Método: ** 2.3 -> Programa Simple, sin mucho riesgo
-**Clases: ** 6.4 -> Programa Simple, sin mucho riesgo
-**Archivos: ** 7.4 -> Programa Simple, sin mucho riesgo
+**Método:** 2.3 -> Programa Simple, sin mucho riesgo
+
+**Clases:** 6.4 -> Programa Simple, sin mucho riesgo
+
+**Archivos:** 7.4 -> Programa Simple, sin mucho riesgo
 
 Éstos valores **aumentaron** con respecto a los datos obtenidos en el cierre del ciclo 1.
 
