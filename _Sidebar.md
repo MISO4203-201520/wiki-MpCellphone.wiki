@@ -1,43 +1,28 @@
 **Intro**
-* [[About lettuce]]
+* [[Home]]
 
-**Getting started**
-* [[Getting started]]
-* [[Migration from 3.x to 4.x]]
-* [[Basic usage]]
-* [[Asynchronous API (3.x)|Asynchronous-Connections]]
-* [[Asynchronous API (4.x)|Asynchronous-API-(4.0)]]
-* [[Reactive API (4.x)|Reactive API (4.0)]]
-* [[Publish/Subscribe (3.x)|Pub-Sub]]
-* [[Publish/Subscribe (4.x)|Pub-Sub-(4.0)]]
-* [[Transactions/Multi|Transactions]]
+**Generalidades**
+* [[Funcionalidades Generales]]
+* [[Requerimientos Global]]
+* [[Modelo de datos]]
+* [[Arquitectura]]
 
-**HA and Sharding**
-* [[Redis Sentinel|Redis-Sentinel]]
-* [[Redis Cluster (3.x)|Redis-Cluster]]
-* [[Redis Cluster (4.x)|Redis Cluster (4.0)]]
-* [[ReadFrom Settings]]
+**Ciclo 1**
+* [[Objetivos y su medición]]
+* [[Plan de riesgos]]
+* [[Reglas de funcionamiento]]
+* [[Requerimientos Ciclo 1]]
+* [[Manejo de tareas Ciclo 1]]
+* [[Sonar Calidad de la aplicación]]
+* [[Deuda Técnica]]
+* [[Cierre Ciclo 1]]
 
-**Advanced usage**
-* [[Configuring Client resources]]
-* [[Client options]]
-* [[SSL Connections|SSL-Connections]]
-* [[Unix Domain Sockets|Unix-Domain-Sockets]]
-* [[Streaming API|Streaming-API]]
-* [[Events|Connection-Events]]
-* [[Connection Interfaces (3.x)|Connection Interfaces]]
-* [[Command Interfaces (4.x)|Command-Interfaces-(4.0)]]
-* [[Stateful Connections (4.x)|Stateful-connections-(4.0)]]
-* [[Pipelining/Flushing|Pipelining-and-command-flushing]]
-* [[Custom commands|Custom-commands,-outputs-and-command-mechanics]]
-
-**Integration and Extension**
-* [[Codecs (3.x)|Codecs]]
-* [[Codecs (4.x)|Codecs-(4.x)]]
-* [[CDI Support|CDI-Support]]
-* [[Spring Support|Spring-Support]]
-
-**Internals**
-* [[Command execution reliability|Command-execution-reliability]]
-* [[Connection Internals|Connection-Internals]]
-* [[Who uses lettuce]]
+**Ciclo 2**
+* [[Objetivos y su medición]]
+* [[Plan de riesgos]]
+* [[Reglas de funcionamiento]]
+* [[Requerimientos Ciclo 1]]
+* [[Manejo de tareas Ciclo 1]]
+* [[Sonar Calidad de la aplicación]]
+* [[Deuda Técnica]]
+* [[Cierre Ciclo 1]]
