@@ -41,7 +41,8 @@ Para el ciclo 2 se plantean los siguientes objetivos:
 * Entender los objetivos del ciclo 2
 
 
-**Metodología**
+**METODOLOGÍA**
+
 Para este ciclo se continua trabajando con la misma metodología planteada en el ciclo 1.
 
 Para ver el Excel con lo relacionado con los objetivos del ciclo puede ingresar al documento a través del siguiente enlace:
