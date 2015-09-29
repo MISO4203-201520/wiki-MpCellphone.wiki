@@ -24,6 +24,7 @@ Los requerimientos del ciclo 1 son los mostrados a continuación, los cuales se 
 **R6.** El sistema debe ofrecer al proveedor la posibilidad de agregar un descuento especial a alguno de sus productos. Esta información debe desplegarse en el catálogo. **Todos**
 
 ### Requerimientos Ciclo 2
+[Link Text](URL_to_wiki)
 
 Los requerimientos del ciclo 2 son los mostrados a continuación.
 
