@@ -1,6 +1,6 @@
 Para el ciclo 2 se plantean los siguientes objetivos:
 
-** OBJETIVOS GRUPALES
+**OBJETIVOS GRUPALES**
 
 **1.** Revisar en forma crítica
 * Lo realizado en el Ciclo 1 sobre el producto
@@ -14,7 +14,7 @@ Para el ciclo 2 se plantean los siguientes objetivos:
 **3.** Estimación
 * Estimar tiempo de construcción de artefactos del ciclo 2, para este objetivo se plantea una métrica fuera de la metodología usada para la medición de los objetivos.
 
-                    _**Diferencia de el tiempo estimado y el tiempo real gastado**_
+                 _**Diferencia de el tiempo estimado y el tiempo real gastado**_
 
 **4.** Planeación
 * Realizar planeación semana 1
@@ -24,7 +24,7 @@ Para el ciclo 2 se plantean los siguientes objetivos:
 **5.** Valor Ganado
 *  Utilizar el concepto de valor ganado para la realizar seguimiento .
 
-** OBJETIVOS INDIVIDUALES
+** OBJETIVOS INDIVIDUALES**
 
 **1.** Seguimiento
 * Conocer y manejar YouTrack.
