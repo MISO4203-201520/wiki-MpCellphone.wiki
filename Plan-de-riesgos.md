@@ -13,3 +13,15 @@ Los riesgos planteados para el ciclo 1 son:
 **3. Si** el equipo  no trabaja de manera organizada y coordinada, **entonces:** el proyecto no cumplirá los requerimientos, tendrá retrasos importantes, mala calidad y el equipo no estará motivado.
 
 ![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/PlanMitigacion3.png)
+
+### CICLO 2
+
+Se dejan los mismos riesgos definidos para el Ciclo 1, y además se ingresan algunos nuevos.
+
+**4. Si** la infraestructura utilizada para el desarrollo del proyecto (máquinas virtuales) no se encuentra en funcionamiento, **entonces:** no se podrá tener acceso al ambiente de trabajo de manera normal lo que impedirá el trabajo.
+
+![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/PlanMitigacion4.png)
+
+**5. Si** la estimación de tiempo realizada a cada uno de los requerimientos no es la adecuada, **entonces:** habrá sobrestimación o subestimación de esfuerzos para los desarrolladores.
+
+![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/PlanMitigacion5.png)
