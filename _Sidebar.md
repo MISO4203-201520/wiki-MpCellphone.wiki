@@ -32,3 +32,16 @@
 * [[Cierre Ciclo 2   Análisis Estrella]]
 
 
+**Ciclo 3**
+* [[Reglas de funcionamiento]]
+* [[Objetivos - medición]]
+* [[Plan de riesgos]]
+* [[Requerimientos Ciclo 3]]
+* [[Seguimiento de tareas]]
+* [[Estimación  ]]
+* [[Técnica de Valor Ganado  ]]
+* [[Seguimiento valor ganado- Análisis de Estrella  ]]
+* [[Sonar Calidad  ]]
+* [[Deuda Técnica Ciclo 3  ]]
+* [[Cierre Ciclo 3   Análisis Estrella  ]]
+
