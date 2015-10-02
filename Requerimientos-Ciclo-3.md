@@ -1,5 +1,6 @@
+**Código**| **Requerimiento**
+:-- | :--: 
 REQ-24 | El sistema debe controlar que la cantidad no exceda al máximo de inventario disponible registrado por el proveedor. (Cantidad de celulares de la misma marca-modelo).
-
 REQ-34 | El sistema debe presentar una opción para ver la lista de transacciones realizadas por el cliente. FG-11
 REQ-35 | Realizar búsqueda por rangos de fechas. FG-06
 
