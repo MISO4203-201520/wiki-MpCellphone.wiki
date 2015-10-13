@@ -13,8 +13,3 @@ REQ-35 | Realizar búsqueda por rangos de fechas. FG-06
 REQ-36 | El usuario puede calificar los servicios de la aplicación.
 REQ-37 | El sistema debe mostrar varios temas a calificar para medir la calidad por separado. 
 REQ-38 | Dentro de los temas a calificar, el usuario podrá escoger un proveedor y darle su calificación.
-
-
-**CAMBIOS**
-**Req Cambiado**| **Requerimiento Nuevo**
-:-- | :--: 
