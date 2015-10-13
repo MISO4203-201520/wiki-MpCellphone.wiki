@@ -1,4 +1,4 @@
-Para el ciclo 2 se plantean los siguientes objetivos:
+Para el ciclo 3 se plantean los siguientes objetivos:
 
 **OBJETIVOS GRUPALES**
 
