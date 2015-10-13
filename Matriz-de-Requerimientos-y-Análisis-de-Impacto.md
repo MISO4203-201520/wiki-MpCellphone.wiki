@@ -12,4 +12,5 @@ En esta matriz se plasman todos los requerimientos que han sido desarrollados, d
 En esta hoja se plasma el análisis de impacto que tienen cada una de las solicitudes de cambio realizadas por el cliente, en esta se especifican los requerimientos afectados con la solicitud de cambio y cada uno de los archivos que se van a trabajar y/o afectar con el desarrollo de estas.
 
 En el siguiente **enlace** podrá encontrar las hojas de Excel en las que se desarrollaron cada una de las matrices:
+
 https://docs.google.com/spreadsheets/d/1UWT0gwph9QLDtwNRv3yi_LwCmtZiEVhVTrtOAyhXWlE/edit?usp=sharing
