@@ -47,7 +47,6 @@
 * [[Estimación Tiempo]]
 * [[Valor Ganado]]
 * [[Calidad]]
-* [[Deuda Técnica Ciclo 3]]
 * [[Cierre Ciclo 3   Análisis Estrella]]
 * [[Plan de mejora Ciclo 4]]
 
