@@ -1,6 +1,6 @@
 <b>Historia de Requerimientos</b>
 
-Requerimientos iniciales: 43
+Requerimientos iniciales: 43<br />
 (+) Requerimientos nuevos en ciclos 2 y 3 : 4
 (+) Nuevas solicitudes de cambio Ciclo 3 : 5
 (-) Requerimientos repetidos : 6
