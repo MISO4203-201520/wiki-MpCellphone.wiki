@@ -38,6 +38,7 @@
 * [[Objetivos - medición]]
 * [[Plan de riesgos]]
 * [[Ejercicio de análisis y mejora de requerimientos]]
+* [[Reporte Requerimientos]]
 * [[Requerimientos Ciclo 3]]
 * [[Solicitudes de Cambio]]
 * [[Especificación para el desarrollo de Pruebas]]
