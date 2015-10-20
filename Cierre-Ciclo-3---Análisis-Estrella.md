@@ -1,0 +1,1 @@
+![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/An%C3%A1lisis%20de%20estrella.jpg)
