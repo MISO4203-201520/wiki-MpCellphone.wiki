@@ -14,3 +14,5 @@ A partir de lo anterior se pudieron identificar los requerimientos que serán ab
 
 
 ![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/Requerimientos%20Ciclo%204.PNG)
+
+![Video MarketPhone](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/VideoMarketPhone/MarketPhone2.html)
