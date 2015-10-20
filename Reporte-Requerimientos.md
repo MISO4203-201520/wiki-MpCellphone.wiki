@@ -1,6 +1,9 @@
 Resumen
 
-**Detalle**|**Nro requerimientos**|**Acumulado
+<table>
+<th>
+<td>**Detalle**</td><td>**Nro requerimientos**</td><td>**Acumulado</td>
+</th>
 :-- | :--: 
 (+) 43 | Requerimientos iniciales | 43
 (+)  4 | Requerimientos nuevos en ciclo 2 y 3 | 47
