@@ -9,4 +9,4 @@ https://docs.google.com/spreadsheets/d/1UWT0gwph9QLDtwNRv3yi_LwCmtZiEVhVTrtOAyhX
 A partir de lo anterior se pudieron identificar los requerimientos que serán abordados para ciclo 4, mostrados en la siguiente gráfica:
 
 
-
+![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/Requerimientos%20Ciclo%204.PNG)
