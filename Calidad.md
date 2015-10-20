@@ -49,7 +49,7 @@ Se tiene que:
 
 Finalmente se muestra un gráfica del comportamiento de la deuda técnica en el transcurso del tiempo.
 
-![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/DebtTime3.PNG)
+![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/PiramideDebt3.PNG)
 
 **5. Cobertura de código con la implementación de pruebas**
 
