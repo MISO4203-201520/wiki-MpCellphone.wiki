@@ -9,3 +9,16 @@ Las **ventajas** de haber realizado esto es el poder tener una organización sob
 Como principal **desventaja** al interior del grupo es el poder culturizarnos para realizar juiciosamente el registro de tiempo.
 
 Algunos de los **reportes** obtenidos por esta herramienta para este ciclo son los mostrados a continuación:
+
+####Tiempo gastado por persona.
+
+El reporte en youtrack presenta la siguiente distribución en tiempo consumido por cada miembro del equipo desde el inicio del proyecto a la actualidad: 
+
+**Persona**| **Tiempo**
+:-- | :--: 
+Cesar Forero (ca.forero10) | 25h 15m
+Cindy Hernandez (cv.hernandez10)| 68h 15m
+Germán González Montero (g.gonzalez10)|43h
+Jhonatan del Chiaro (jb.del10)|16h
+Mauricio Amaya (m.amaya11)|27h 30m
+
