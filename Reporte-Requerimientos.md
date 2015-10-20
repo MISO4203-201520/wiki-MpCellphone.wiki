@@ -1,6 +1,6 @@
+Resumen
 
-
-**Detalle**| **Nro requerimientos** |**Acumulado
+**Detalle**|**Nro requerimientos**|**Acumulado
 :-- | :--: 
 (+) 43 | Requerimientos iniciales | 43
 (+)  4 | Requerimientos nuevos en ciclo 2 y 3 | 47
