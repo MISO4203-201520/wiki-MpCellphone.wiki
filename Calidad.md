@@ -31,21 +31,21 @@ Se tiene que el 61,8% del código se encuentra documentado, resaltando que se ti
 
 **4. Deuda Técnica**
 
-Actualmente, el proyecto se encuentra con calificación A con un Ratio de deuda Técnica del 1,2%, lo cual indica la relación existente entre la deuda técnica actual y el esfuerzo de reiniciar el proyecto. EL tiempo para dar solución a la deuda es de 5 días y 4h, en este aspecto consideramos que es manejable para el equipo y se puede dar solución en el nuevo ciclo del proyecto. Se nos incremento en 4 días con respecto al ciclo 1 debido al incremento de manejo de excepciones, principales bugs que están siendo reportados en Sonar.
+Actualmente, el proyecto se encuentra con calificación A con un Ratio de deuda Técnica del 0,9% (disminuyó con respecto al ciclo 2), lo cual indica la relación existente entre la deuda técnica actual y el esfuerzo de reiniciar el proyecto. EL tiempo para dar solución a la deuda es de 5 días (Factor que también disminuyo).
 
 ![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/Debt3.PNG)
 
 Se tiene que:
 
-**1. Bloqueante:** no tenemos problemas bloqueantes
+**1. Bloqueante:** no tenemos problemas bloqueantes.
 
-**2. Crítica:** existen 27 errores críticos los cuales hacen referencia al manejo de throw y exceptions.
+**2. Crítica:** no tenemos problemas críticos.
 
-**3. Mayor:** se presentan 161 errores, relacionados con duplicación de algunas sentencias de código e issues relacionados bloques comentados en el código.
+**3. Mayor:** se presentan 117 errores, relacionados con duplicación de algunas sentencias de código e issues relacionados bloques comentados en el código y cobertura de pruebas. Lo cual disminuyo en gran cantidad.
 
-**4. Menor:** tenemos 110 errores relacionados con la forma como se hace el return de algunos atributos.
+**4. Menor:** tenemos 24 errores. Factor qeu disminuyó en gran cantidad con respecto al ciclo 2.
 
-**5. Info:** existen 3 relacionados con la forma como se realizan los comentarios.
+**5. Info:** no tenemos problemas de tipo info.
 
 Finalmente se muestra un gráfica del comportamiento de la deuda técnica en el transcurso del tiempo.
 
