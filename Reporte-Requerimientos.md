@@ -1,4 +1,7 @@
 Resumen
+**Código**| **Requerimiento**
+:-- | :--: 
+FG-01 | Disponer de una galería virtual para que los teléfonos puedan ser buscados y visualizados y que admita criterios de clasificación (modelo, marca, ciudad de venta, rango de precios, proveedor, calificación de proveedor.) 
 
 | **Detalle** | **Nro requerimientos** | **Acumulado |
 | -- | :--: | :--: |
