@@ -26,7 +26,7 @@ Mauricio Amaya (m.amaya11)|27h 30m
 
 En este reporte se puede percibir la cantidad de tareas asumidas y reportadas por cada miembro del equipo.
 
-![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/burndownciclo3.PNG)
+![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/tareasCiclo3.PNG)
 
 #### Burndown ciclo 3
 
