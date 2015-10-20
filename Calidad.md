@@ -1,4 +1,4 @@
-El análisis realizado a continuación es con valores de Sonar tomados el día **Lunes 29 de Sept.**
+El análisis realizado a continuación es con valores de Sonar tomados el día **Martes 20 de Octubre.**
 
 **1.Tamaño**
 
