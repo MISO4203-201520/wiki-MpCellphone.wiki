@@ -37,7 +37,7 @@
 * [[Definición de nuevo roles]]
 * [[Objetivos - medición]]
 * [[Plan de riesgos]]
-* [[Ejercicio de análisis y mejora de requerimientos]]
+* [[Análisis, cobertura y mejora de requerimientos]]
 * [[Reporte Requerimientos]]
 * [[Requerimientos Ciclo 3]]
 * [[Solicitudes de Cambio]]
@@ -49,4 +49,3 @@
 * [[Calidad]]
 * [[Cierre Ciclo 3   Análisis Estrella]]
 * [[Plan de mejora Ciclo 4]]
-
