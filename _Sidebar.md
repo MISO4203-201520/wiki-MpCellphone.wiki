@@ -40,6 +40,7 @@
 * [[Ejercicio de análisis y mejora de requerimientos]]
 * [[Requerimientos Ciclo 3]]
 * [[Solicitudes de Cambio]]
+* [[Especificación para el desarrollo de Pruebas]]
 * [[Seguimiento tareas]]
 * [[Matriz de Requerimientos y Análisis de Impacto]]
 * [[Estimación Tiempo]]
