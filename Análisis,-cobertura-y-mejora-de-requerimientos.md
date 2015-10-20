@@ -4,7 +4,7 @@ https://docs.google.com/spreadsheets/d/1cngq_Bn2d7UzM5rw16ddOTutyk_rak5HSeQekuVc
 
 <u><b>Cobertura de Requerimientos</b></u>
 
-Con base en este ejercicio anterior se determinó la cobertura actual de los requerimientos que es del <b>80%</b>. A la fecha se han realizado 30 requerimientos y quedan pendientes 10 para ciclo 4.
+Con base en este ejercicio anterior se determinó la cobertura actual de los requerimientos que es del <b>78.26%</b>. A la fecha se han realizado 36 requerimientos y quedan pendientes 10 para ciclo 4.
 
 Por otro lado realizamos el estado de los requerimientos, este ejercicio se encuentra en el enlace de Excel mostrado a continuación:
 
