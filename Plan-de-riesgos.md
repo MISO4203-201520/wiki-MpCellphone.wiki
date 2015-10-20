@@ -25,3 +25,21 @@ Se dejan los mismos riesgos definidos para el Ciclo 1, y además se ingresan alg
 **5. Si** la estimación de tiempo realizada a cada uno de los requerimientos no es la adecuada, **entonces:** habrá sobrestimación o subestimación de esfuerzos para los desarrolladores.
 
 ![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/PlanMitigacion5.png)
+
+### CICLO 3
+
+Para el ciclo 3 se mantienen los riesgos de los anteriores ciclos pero agregamos dos nuevos.
+
+**6 .Si** los nuevos integrantes del grupo no se adaptan a la metodología de trabajo, **entonces:** habrán retraso en los requerimientos y baja calidad del código.
+
+Plan de mitigación: 
+
+1. Capacitación temprana de las herramientas y la arquitectura de la aplicación. Así como, de las características del código y la estructura del mismo.
+
+2. Permitir una comunicación abierta de los nuevos miembros para encontrar mejoras en la forma de codificación actual y resolver dudas.
+
+**7 .Si** el grupo de trabajo no cumple el manejo de las pruebas definida en la estrategia de pruebas para este ciclo, **entonces** el código no estará cubierto lo que afectará su calidad y el desarrollo futuro.
+
+3. Revisar los tutoriales previstos sobre pruebas y dialogar con nosotros en caso de dudas de su implementación.
+
+4. Mantener apoyo constante entre todos para el cumplimiento de nuestra meta en cubrimiento de pruebas.
