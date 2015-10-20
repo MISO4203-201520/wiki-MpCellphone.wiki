@@ -1,7 +1,7 @@
 En esta seccion se muestran los requerimientos seleccionados para realizar en ciclo 3, cabe resaltar que el código CC hace referencia a **Control de Cambios**
 
 **Código**| **Requerimiento**| **Responsable**
-:-- | :--: 
+:-- | :--: | :--:
 REQ-5 | El proveedor puede consultar, agregar, editar o eliminar productos solamente de su catálogo. No debe permitirse que pueda ver o editar catálogos de otros proveedores. | Cesar
 REQ-6 | El sistema debe validar que no se incluya un producto con imei previamente registrado (consumir servicio imei Policía Nacional). Si existe el IMEI en el servicio no debe permitir la creación. | Cesar
 REQ-11 | El proveedor puede verificar el estado de sus ventas realizadas por cada producto. | German
