@@ -50,3 +50,11 @@ Se tiene que:
 Finalmente se muestra un gráfica del comportamiento de la deuda técnica en el transcurso del tiempo.
 
 ![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/DebtTime3.PNG)
+
+**5. Cobertura de código con la implementación de pruebas**
+
+Se hizo un trabao fuerte en el equipo para lograr tener más del **50%** de cobertura del código. Según la metrica en sonar se tiene un **58,8%** de cobertura de código, ***65,6%* de cobertura de líneas de código. Todos los tests realizados tienen una ejecución exitosa.
+
+EL total de TESTS elaborado es de **247**.
+
+![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/CoberturaCodigo.PNG)
