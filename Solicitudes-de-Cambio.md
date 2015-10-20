@@ -1,5 +1,3 @@
-**SOLICITUDES DE CAMBIO**
-
 **Código**| **Requerimiento Nuevo**
 :-- | :--: 
 CC01 | Debe ser posible agregar al  producto varias FOTOS del teléfono en alta resolución que permitan ver el estado del aparato. 
