@@ -2,7 +2,7 @@ Se llevo a acabo un ejercicio de análisis y mejora de los requerimientos defini
 
 https://docs.google.com/spreadsheets/d/1cngq_Bn2d7UzM5rw16ddOTutyk_rak5HSeQekuVc0Ic/edit?usp=sharing
 
-* Cobertura de Requerimientos
+<u><b>Cobertura de Requerimientos</b></u>
 
 Con base en este ejercicio se determino la cobertura actual de los requerimientos que es del <b>78%</b>. A la fecha se han realizado 30 requerimientos y quedan pendientes 10 para ciclo 4
 
