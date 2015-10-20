@@ -2,11 +2,9 @@ El análisis realizado a continuación es con valores de Sonar tomados el día *
 
 **1.Tamaño**
 
-A la fecha especificada el **total de líneas de código analizadas** fueron _____. Además se cuenta con _____ ficheros del proyecto,  ____ directorios y finalmente se tiene _____ lineas de código del proyecto. 
+A la fecha especificada el **total de líneas de código analizadas** fueron 9392. Además se cuenta con 182 ficheros del proyecto,  29 directorios y finalmente se tiene 14605 lineas de código del proyecto. 
 
-A manera de estructura se cuenta con ____ métodos, ____ clases, ____ sentencias y _____ accesores del proyecto.
-
-Con relación al ciclo 2 y segun el tamaño total en LOC el incremento fue de **_____%.**
+A manera de estructura se cuenta con 810 métodos, 141 clases, 3051 sentencias y 458 accesores del proyecto.
 
 ![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/Lineas%20Codigo3.PNG)
 
@@ -16,18 +14,18 @@ Según la Complejidad ciclomática: métrica del software que proporciona una me
 
 Se juzga que el riesgo actual del proyecto se tiene que:
 
-**Método:** _  -> Programa Simple, sin mucho riesgo
+**Método:** 2.3  -> Programa Simple, sin mucho riesgo
 
-**Clases:**  ___-> Programa Simple, sin mucho riesgo
+**Clases:**  6.4 -> Programa Simple, sin mucho riesgo
 
-**Archivos:** ___ -> Programa Simple, sin mucho riesgo
+**Archivos:** 7.4 -> Programa Simple, sin mucho riesgo
 
 Éstos valores **aumentaron** con respecto a los datos obtenidos en el cierre del ciclo 2.
 
 ![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/Complejidad3.PNG)
 
 **3. Documentación**
-Se tiene que el _____ del código se encuentra documentado, resaltando que se tienen _____ líneas de comentarios.
+Se tiene que el 61,8% del código se encuentra documentado, resaltando que se tienen 1205 líneas de comentarios.
 
 ![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/Doc3.PNG)
 
