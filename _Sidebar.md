@@ -48,5 +48,5 @@
 * [[Valor Ganado]]
 * [[Calidad]]
 * [[Cierre Ciclo 3   Análisis Estrella]]
-* [[Resumen Evaluaciones Individuales]]
+* [[Resultados Evaluaciones Individuales]]
 * [[Plan de mejora Ciclo 4]]
