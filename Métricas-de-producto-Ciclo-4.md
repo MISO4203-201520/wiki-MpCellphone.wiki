@@ -8,9 +8,9 @@ https://drive.google.com/open?id=1V6CAvhy-IjRVrb-z7g4qCpaDOyupJ2_dtzvC5fcEQTg
 
 En este se puede observar el monto acumulado de las líneas en cada uno de los ciclos y ver cómo hemos crecido durante el proyecto. Vale resaltar que en el ciclo 2 se creció bastante con respecto a los otros debido a los cambios de los templates del proyecto.
 
-Al cierre del proyecto tenemos un proyecto con tamaño de 16,580 LOC, de las cuales 1,966 corresponden a ciclo 4 distribuidas así:
+Al cierre del proyecto tenemos un proyecto con tamaño de 16,522 LOC, de las cuales 1,966 corresponden a ciclo 4 distribuidas así:
 
-BACK: 1,043 (incrementaron principalmente por pruebas)
+BACK: 985 (incrementaron principalmente por pruebas)
 REST: 257
 FRONT: 666
 
@@ -18,7 +18,7 @@ FRONT: 666
 
 De acuerdo con el proceso de estimación, los requerimientos del ciclo 4 tenían un tiempo de 52.6 horas, mientras que los de back tendría un tiempo total de 186.2 horas. Los tiempos reales de acuerdo con el registro en youtrack son de 40 y 70 respectivamente. Se debe continuar afinando el proceso tanto de estimación como de registro.
 
-Para este ciclo teníamos un total de **7 requerimientos y 3 Controles de Cambio**. De estos desarrollos planeados quedaron faltantes dos controles de cambio para un alcance del **80%** de los requerimientos planteados para el ciclo. Lamentablemente nuestro compañero Jonathan no cumplio con sus requerimientos para este ciclo y por lo tanto tampoco las pruebas de los mismos, lo que afectó el cumplimiento de nuestros objetivos.
+Para este ciclo teníamos un total de **7 requerimientos y 3 Controles de Cambio**. De estos desarrollos planeados quedaron faltantes dos controles de cambio para un alcance del **80%** de los requerimientos planteados para el ciclo. Lamentablemente nuestro compañero Jonathan no cumplió con sus requerimientos para este ciclo y por lo tanto tampoco las pruebas de los mismos, lo que afectó el cumplimiento de nuestros objetivos.
 
 ##Cubrimiento de pruebas
 
