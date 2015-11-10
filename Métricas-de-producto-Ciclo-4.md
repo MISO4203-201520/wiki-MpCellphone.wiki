@@ -18,7 +18,7 @@ FRONT: 666
 
 De acuerdo con el proceso de estimación, los requerimientos del ciclo 4 tenían un tiempo de 52.6 horas, mientras que los de back tendría un tiempo total de 186.2 horas. Los tiempos reales de acuerdo con el registro en youtrack son de 40 y 70 respectivamente. Se debe continuar afinando el proceso tanto de estimación como de registro.
 
-Para este ciclo teníamos un total de **7 requerimientos y 3 Controles de Cambio**. De estos desarrollos planeados quedaron faltantes dos controles de cambio para un alcance del **80%** de los requerimientos planteados para el ciclo.
+Para este ciclo teníamos un total de **7 requerimientos y 3 Controles de Cambio**. De estos desarrollos planeados quedaron faltantes dos controles de cambio para un alcance del **80%** de los requerimientos planteados para el ciclo. Lamentablemente nuestro compañero Jonathan no cumplio con sus requerimientos para este ciclo y por lo tanto tampoco las pruebas de los mismos, lo que afectó el cumplimiento de nuestros objetivos.
 
 ##Cubrimiento de pruebas
 
