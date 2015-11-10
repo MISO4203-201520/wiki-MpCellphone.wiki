@@ -43,3 +43,15 @@ Plan de mitigación:
 3. Revisar los tutoriales previstos sobre pruebas y dialogar con nosotros en caso de dudas de su implementación.
 
 4. Mantener apoyo constante entre todos para el cumplimiento de nuestra meta en cubrimiento de pruebas.
+
+### CICLO 4
+
+Para el ciclo 4 se mantienen los riesgos de los anteriores ciclos pero agregamos uno nuevo.
+
+**6 .Si** los integrantes del equipo no logran aprenden a realizar las pruebas de REST y Selenium, **entonces:** habrán retraso e incumplimiento en la cobertura de pruebas que se tiene para el proyecto.
+
+Plan de mitigación: 
+
+1. Aprender a realizar la pruebas de REST y Selenium para poder hacer la mejor y mayor implementación de estas en el proyecto.
+
+2. Si una persona logra entender la realización de alguna de esta pruebas de las que se presentan tanto déficit en el equipo, esta se encarga de explicarle a los demás.
