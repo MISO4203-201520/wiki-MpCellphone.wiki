@@ -16,6 +16,12 @@ Se corrigieron los defectos encontrados en el ciclo 3, en especial relacionado c
 
 Los anteriores ajustes estaban incluidos en el plan de trabajo y en algunos casos, consumieron más tiempo de lo presupuestado. Debemos mejorar más en la estimación.
 
+Los costos de calidad asociados a estos cambios es alrededor de 11 horas en corrección de defectos y unas 8 horas en revisión de código.
+
+Corrección de defectos | Inspección de código | Inspección de Requerimientos|Total
+:--:|:--:|:--:|:--:
+ 11 |7|1| 19 horas
+
 ##Análisis de Sonar
 
 El análisis realizado a continuación es con valores de Sonar tomados el día **Martes 11 de Noviembre.**
