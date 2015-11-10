@@ -42,7 +42,7 @@ Se juzga que el riesgo actual del proyecto se tiene que:
 
 Estos valores **aumentaron** con respecto a los datos obtenidos en el cierre del ciclo 2.
 
-![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/COMPLEJIDAD4.PNG)
+![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/Complejidad4.PNG)
 
 **3. Documentación**
 Se tiene que el 62,4% del código se encuentra documentado, resaltando que se tienen 1724 líneas de comentarios.
