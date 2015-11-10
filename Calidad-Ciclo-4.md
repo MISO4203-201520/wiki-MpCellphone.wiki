@@ -73,8 +73,8 @@ Finalmente se muestra un gráfica del comportamiento de la deuda técnica en el 
 
 **5. Cobertura de código con la implementación de pruebas**
 
-Se hizo un trabajo fuerte en el equipo para lograr tener más del **70%** de cobertura del código. Según la métrica en sonar se tiene un **71,8%** de cobertura de código, ***76,3%* de cobertura de líneas de código. Todos los tests realizados tienen una ejecución exitosa. Lamentablemente no pudimos avanzar correctamente con las pruebas de servicios y Selenium.
+Se hizo un trabajo fuerte en el equipo para lograr tener más del **70%** de cobertura del código. Según la métrica en sonar se tiene un **73,3%** de cobertura de código, ***77,6%* de cobertura de líneas de código. Todos los tests realizados tienen una ejecución exitosa. Lamentablemente no pudimos avanzar correctamente con las pruebas de servicios y Selenium por lo que nos concentramos en que a nivel de backend se superara lo esperado.
 
-EL total de TESTS elaborado es de **265**.
+El total de TESTS elaborado es de **265**.
 
 ![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/Test.PNG)
