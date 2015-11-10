@@ -2,7 +2,7 @@
 **La integración de los nuevos miembros.**
 La integración de los nuevos miembros que ingresaron a partir del ciclo 3 se realizó de manera exitosa. Los nuevos miembros realizaron requerimientos completos, participaron activamente en las reuniones y toma de decisiones. Esta integración se realizó gracias al apoyo de la mayoría de los miembros anteriores quienes ofrecieron apoyo y documentación suficiente para este proceso.
 
-**El control de cambios. **
+**El control de cambios.**
 Algunas de las solicitudes de cambio se realizaron en el ciclo 3 y otras en el presente ciclo. Avanzamos en el proceso al realizar inspecciones de las solicitudes de cambio donde pudimos determinar que algunas ya estaban desarrolladas; esto nos ahorró re-trabajo pues en otras condiciones hubiéramos asignado el trabajo a un miembro del equipo quien hubiese perdido tiempo desarrollando de nuevo una funcionalidad ya existente; sin embargo, debemos seguir trabajando en mejorar las estimaciones.
 
 **La trazabilidad de los requerimientos.**
