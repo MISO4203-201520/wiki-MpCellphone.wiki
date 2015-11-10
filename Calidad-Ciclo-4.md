@@ -22,11 +22,11 @@ El análisis realizado a continuación es con valores de Sonar tomados el día *
 
 **1.Tamaño**
 
-A la fecha especificada el **total de líneas de código analizadas** fueron 9392. Además se cuenta con 182 ficheros del proyecto,  29 directorios y finalmente se tiene 14605 lineas de código del proyecto. 
+A la fecha especificada el **total de líneas de código analizadas** fueron 10855. Además se cuenta con 207 ficheros del proyecto,  34 directorios y finalmente se tiene 16522 líneas de código del proyecto. 
 
-A manera de estructura se cuenta con 810 métodos, 141 clases, 3051 sentencias y 458 accesores del proyecto.
+A manera de estructura se cuenta con 960 métodos, 157 clases, 3601 sentencias y 507 accesores del proyecto.
 
-![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/Lineas%20Codigo3.PNG)
+![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/LOC4.PNG)
 
 **2. Complejidad**
 
@@ -40,20 +40,20 @@ Se juzga que el riesgo actual del proyecto se tiene que:
 
 **Archivos:** 7.4 -> Programa Simple, sin mucho riesgo
 
-Éstos valores **aumentaron** con respecto a los datos obtenidos en el cierre del ciclo 2.
+Estos valores **aumentaron** con respecto a los datos obtenidos en el cierre del ciclo 2.
 
-![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/Complejidad3.PNG)
+![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/COMPLEJIDAD4.PNG)
 
 **3. Documentación**
-Se tiene que el 61,8% del código se encuentra documentado, resaltando que se tienen 1205 líneas de comentarios.
+Se tiene que el 62,4% del código se encuentra documentado, resaltando que se tienen 1724 líneas de comentarios.
 
 ![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/Doc3.PNG)
 
 **4. Deuda Técnica**
 
-Actualmente, el proyecto se encuentra con calificación A con un Ratio de deuda Técnica del 0,9% (disminuyó con respecto al ciclo 2), lo cual indica la relación existente entre la deuda técnica actual y el esfuerzo de reiniciar el proyecto. EL tiempo para dar solución a la deuda es de 5 días (Factor que también disminuyo).
+Actualmente, el proyecto se encuentra con calificación A con un Ratio de deuda Técnica del 0,7% (disminuyó con respecto al ciclo 3), lo cual indica la relación existente entre la deuda técnica actual y el esfuerzo de reiniciar el proyecto. El tiempo para dar solución a la deuda es de 4 días con 6 horas (Factor que también disminuyó).
 
-![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/Debt3.PNG)
+![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/Debt4.PNG)
 
 Se tiene que:
 
@@ -61,20 +61,20 @@ Se tiene que:
 
 **2. Crítica:** no tenemos problemas críticos.
 
-**3. Mayor:** se presentan 117 errores, relacionados con duplicación de algunas sentencias de código e issues relacionados bloques comentados en el código y cobertura de pruebas. Lo cual disminuyo en gran cantidad.
+**3. Mayor:** se presentan 118 errores, relacionados con duplicación de algunas sentencias de código e issues relacionados bloques comentados en el código y cobertura de pruebas. Lo cual disminuyó en gran cantidad.
 
-**4. Menor:** tenemos 24 errores. Factor qeu disminuyó en gran cantidad con respecto al ciclo 2.
+**4. Menor:** tenemos 14 errores. Factor que disminuyó en gran cantidad con respecto al ciclo 3.
 
 **5. Info:** no tenemos problemas de tipo info.
 
 Finalmente se muestra un gráfica del comportamiento de la deuda técnica en el transcurso del tiempo.
 
-![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/PiramideDebt3.PNG)
+![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/Debt4-Piramide.PNG)
 
 **5. Cobertura de código con la implementación de pruebas**
 
-Se hizo un trabao fuerte en el equipo para lograr tener más del **50%** de cobertura del código. Según la metrica en sonar se tiene un **58,8%** de cobertura de código, ***65,6%* de cobertura de líneas de código. Todos los tests realizados tienen una ejecución exitosa.
+Se hizo un trabajo fuerte en el equipo para lograr tener más del **70%** de cobertura del código. Según la métrica en sonar se tiene un **71,8%** de cobertura de código, ***76,3%* de cobertura de líneas de código. Todos los tests realizados tienen una ejecución exitosa. Lamentablemente no pudimos avanzar correctamente con las pruebas de servicios y Selenium.
 
-EL total de TESTS elaborado es de **247**.
+EL total de TESTS elaborado es de **265**.
 
-![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/CoberturaCodigo.PNG)
+![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/Test.PNG)
