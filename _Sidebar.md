@@ -54,7 +54,6 @@
 **Ciclo 4**
 * [[Objetivos medición Ciclo 4]]
 * [[Plan de riesgos]]
-* [[Análisis, cobertura y mejora de requerimientos Ciclo 4]]
 * [[Requerimientos Ciclo 4]]
 * [[Seguimiento tareas Ciclo 4]]
 * [[Estimación Tiempo Ciclo 4]]
