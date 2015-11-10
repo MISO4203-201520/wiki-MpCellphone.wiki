@@ -18,10 +18,12 @@ FRONT: 666
 
 De acuerdo con el proceso de estimación, los requerimientos del ciclo 4 tenían un tiempo de 52.6 horas, mientras que los de back tendría un tiempo total de 186.2 horas. Los tiempos reales de acuerdo con el registro en youtrack son de 40 y 70 respectivamente. Se debe continuar afinando el proceso tanto de estimación como de registro.
 
+Para este ciclo teníamos un total de **7 requerimientos y 3 Controles de Cambio**. De estos desarrollos planeados quedaron faltantes dos controles de cambio para un alcance del **80%** de los requerimientos planteados para el ciclo.
+
 ##Cubrimiento de pruebas
 
-De acuerdo con el registro de SonarQube, logramos la meta de cobertura de pruebas de Back del 70% al alcanzar un 71.6%. Debemos seguir trabajando en las pruebas de Jersey y Selenium, las cuales generaron varios confictos en su ejecución por cuenta de configuraciones requeridas en stormpath y podam.
+De acuerdo con el registro de SonarQube, logramos la meta de **cubrimiento de pruebas de Back del 70%** al alcanzar un **71.8%**. Debemos seguir trabajando en las pruebas de Jersey y Selenium, las cuales generaron varios conflictos en su ejecución por cuenta de configuraciones requeridas en stormpath y podam.
 
 ##Anotaciones
 
-El equipo de soporte logró implementar una herramienta de automatización para generar una métrica de lineas de código a partir de anotaciones. La empezamos a utilizar con éxito en el equipo.
+El equipo de soporte logró implementar una herramienta de automatización para generar una métrica de líneas de código a partir de anotaciones. La empezamos a utilizar con éxito en el equipo.
