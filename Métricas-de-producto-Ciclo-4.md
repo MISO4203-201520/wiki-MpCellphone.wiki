@@ -8,6 +8,20 @@ https://docs.google.com/spreadsheets/d/1KkS5V_6ClE47bUWjXFepZxUdRx5FH3TyOrpktA-z
 
 En este se puede observar el monto acumulado de las líneas en cada uno de los ciclos y ver cómo hemos crecido durante el proyecto. Vale resaltar que en el ciclo 2 se creció bastante con respecto a los otros debido a los cambios de los templates del proyecto.
 
+Al cierre del proyecto tenemos un proyecto con tamaño de 16,580 LOC, de las cuales 1,966 corresponden a ciclo 4 distribuidas así:
+
+BACK: 1,043 (incrementaron principalmente por pruebas)
+REST: 257
+FRONT: 666
+
 ##Desarrollo de requerimientos
 
+De acuerdo con el proceso de estimación, los requerimientos del ciclo 4 tenían un tiempo de 52.6 horas, mientras que los de back tendría un tiempo total de 186.2 horas. Los tiempos reales de acuerdo con el registro en youtrack son de 40 y 70 respectivamente. Se debe continuar afinando el proceso tanto de estimación como de registro.
+
 ##Cubrimiento de pruebas
+
+De acuerdo con el registro de SonarQube, logramos la meta de cobertura de pruebas de Back del 70% al alcanzar un 71.6%. Debemos seguir trabajando en las pruebas de Jersey y Selenium, las cuales generaron varios confictos en su ejecución por cuenta de configuraciones requeridas en stormpath y podam.
+
+##Anotaciones
+
+El equipo de soporte logró implementar una herramienta de automatización para generar una métrica de lineas de código a partir de anotaciones. La empezamos a utilizar con éxito en el equipo.
