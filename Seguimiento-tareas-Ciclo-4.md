@@ -25,6 +25,7 @@ Mauricio Amaya (m.amaya11)|35h|58h 30m
 Lo primero que debemos tener en cuenta es que los miembros ca.forero10 y m.amaya11 solo estuvieron presentes en los dos últimos ciclos, por ello su diferencia de tiempo. Basado en los resultados presentes en la tabla se puede deducir que posiblemente las tareas dadas a los nuevos miembros nos fueron del todo bien estimadas a su velocidad pues gastaron mucho más tiempo en resolverlas, a diferencia de los antiguos miembros que gastaron un tiempo similar al estimado en el proyecto.
 
 A continuación, se relaciona el tiempo estimado y gastado en el ciclo 4 del proyecto.
+
 **Persona**| **Tiempo Estimado**| **Tiempo Gastado**
 :-- | :--: | :--:
 Cesar Forero (ca.forero10) |22h |26h
