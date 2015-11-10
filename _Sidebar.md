@@ -57,6 +57,7 @@
 * [[Requerimientos Ciclo 4]]
 * [[Seguimiento tareas Ciclo 4]]
 * [[Estimación Tiempo Ciclo 4]]
+* [[Métricas de producto Ciclo 4]]
 * [[Valor Ganado Ciclo 4]]
 * [[Calidad Ciclo 4]]
 * [[Cierre Ciclo 4 Análisis Estrella]]
