@@ -15,7 +15,7 @@ Algunos de los **reportes** obtenidos por esta herramienta para este ciclo son l
 El reporte en youtrack presenta la siguiente distribución en tiempo estimado y consumido por cada miembro del equipo desde el inicio del proyecto a la actualidad: 
 
 **Persona**| **Tiempo Estimado**| **Tiempo Gastado**
-:-- | :--: 
+:-- | :--: | :--:
 Cesar Forero (ca.forero10) |43h 30m |57h 15m
 Cindy Hernandez (cv.hernandez10)| 109h 45m|104h
 Germán González Montero (g.gonzalez10)|120h|102h 55m
@@ -26,7 +26,7 @@ Lo primero que debemos tener en cuenta es que los miembros ca.forero10 y m.amaya
 
 A continuación, se relaciona el tiempo estimado y gastado en el ciclo 4 del proyecto.
 **Persona**| **Tiempo Estimado**| **Tiempo Gastado**
-:-- | :--: 
+:-- | :--: | :--:
 Cesar Forero (ca.forero10) |22h |26h
 Cindy Hernandez (cv.hernandez10)| 58h 30m|60h 30m
 Germán González Montero (g.gonzalez10)|30h|28h 40m
