@@ -48,7 +48,7 @@ Plan de mitigación:
 
 Para el ciclo 4 se mantienen los riesgos de los anteriores ciclos pero agregamos uno nuevo.
 
-**6 .Si** los integrantes del equipo no logran aprenden a realizar las pruebas de REST y Selenium, **entonces:** habrán retraso e incumplimiento en la cobertura de pruebas que se tiene para el proyecto.
+**8 .Si** los integrantes del equipo no logran aprenden a realizar las pruebas de REST y Selenium, **entonces:** habrán retraso e incumplimiento en la cobertura de pruebas que se tiene para el proyecto.
 
 Plan de mitigación: 
 
