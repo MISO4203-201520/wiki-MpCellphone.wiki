@@ -1,3 +1,5 @@
+(En construcción)
+
 ![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/EstrellaCiclo4.png)
 **La integración de los nuevos miembros.**
 La integración de los nuevos miembros se realizó de manera completa, los nuevos miembros realizaron requerimientos completos y participaron activamente en las reuniones y toma de decisiones. Esta integración se realizó gracias al apoyo de la mayoría de los miembros anteriores quienes ofrecieron apoyo y documentación suficiente para este proceso.
