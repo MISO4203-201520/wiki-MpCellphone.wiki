@@ -52,9 +52,9 @@
 * [[Plan de mejora Ciclo 4]]
 
 **Ciclo 4**
-* [[Objetivos - medición]]
+* [[Objetivos medición Ciclo 4]]
 * [[Plan de riesgos]]
-* [[Análisis, cobertura y mejora de requerimientos]]
+* [[Análisis, cobertura y mejora de requerimientos Ciclo 4]]
 * [[Reporte Requerimientos Finalizados]]
 * [[Requerimientos Ciclo 4]]
 * [[Seguimiento tareas Ciclo 4]]
