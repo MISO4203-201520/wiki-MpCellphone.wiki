@@ -46,4 +46,4 @@ En este reporte se puede percibir la cantidad de tareas asumidas y reportadas po
 
 En este reporte se puede observar que a diferencia de otros ciclos no se mantuvo un desarrollo fijó a la gráfica estimada para el proyecto. Esto se debe a dos factores principales; primero a no llevar un control de cierre de tareas con sus tiempos en el momento que se debía, y segundo por demoras en el desarrollo de los requerimientos durante las primeras dos semanas. Ambas cosas impactaron el estimado de las tareas como se puede observar.
 
-![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/burndownCiclo4.PNG?)
+![](https://github.com/MISO4203-201520/wiki-MpCellphone/blob/master/BurndownCiclo4.PNG?)
